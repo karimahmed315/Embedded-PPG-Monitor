@@ -1,0 +1,86 @@
+# Build artifacts
+*.o
+*.obj
+*.a
+*.lib
+*.lst
+*.map
+*.out
+*.elf
+*.hex
+*.bin
+*.s19
+*.srec
+*.dump
+*.exe
+
+# Dependency/metadata files
+*.d
+*.dep
+
+# IDE/editor
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+.vs/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# STM32Cube / Eclipse-based
+.settings/
+.cproject
+.project
+.mxproject
+Debug/
+Release/
+
+# Keil uVision (if used)
+*.uvguix.*
+*.uvopt* 
+*.uvproj*
+
+# IAR (if used)
+*.ewp
+*.eww
+*.ewd
+settings/
+
+# Quartus / Intel FPGA (if used)
+db/
+incremental_db/
+output_files/
+*.qws
+*.rpt
+
+# ModelSim / Questa (if used)
+work/
+transcript
+vsim.wlf
+
+# Logs & caches
+*.log
+*.cache
+.cache/
+
+# Generated data
+*.csv
+*.jsonl
+*.binlog
+
+# Local docs or analysis outputs
+/docs/validation-logs/

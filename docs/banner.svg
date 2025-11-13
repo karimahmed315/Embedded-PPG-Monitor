@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-label="Embedded-PPG-Monitor banner">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b486b"/>
+      <stop offset="100%" stop-color="#3b8686"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1200" height="280" fill="url(#g)"/>
+  <g transform="translate(40,60)">
+    <text x="0" y="0" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="48" fill="#ffffff" font-weight="700">
+      Embedded‑PPG‑Monitor
+    </text>
+    <text x="0" y="52" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="22" fill="#e6f7ff" font-weight="500">
+      STM32 • Analog Front‑End • FFT‑based DSP
+    </text>
+    <text x="0" y="80" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="22" fill="#e6f7ff" font-weight="500">
+      RED/IR PPG • RS485 • LCD1602 • Verilog
+    </text>
+    <text x="0" y="116" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="18" fill="#d9f2f2">
+      University Project • October 2023
+    </text>
+  </g>
+  <g transform="translate(780,40)">
+    <rect x="0" y="0" width="340" height="200" rx="12" fill="#0a2e36" opacity="0.28"/>
+    <g transform="translate(12,12)">
+      <circle cx="16" cy="16" r="8" fill="#ff5f56"/>
+      <circle cx="42" cy="16" r="8" fill="#ffbd2e"/>
+      <circle cx="68" cy="16" r="8" fill="#27c93f"/>
+    </g>
+    <g transform="translate(18,64)" fill="#bfe6e6" font-family="Consolas, Menlo, monospace" font-size="14">
+      <text x="0" y="0">Photodiode → TIA → HPF/LPF → Gain</text>
+      <text x="0" y="24">→ ADC  |  Window → FFT → Peak → BPM</text>
+      <text x="0" y="48">RED/IR interleave → AC/DC</text>
+      <text x="0" y="72">→ R‑ratio → SpO2</text>
+    </g>
+  </g>
+</svg>
